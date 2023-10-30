@@ -5,7 +5,7 @@
 | 3 | It has Bluetooth connection with phone |
 | 4 | The bot can sing aarti songs and chant mantras |
 
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147732178/4136a379-2ac3-409f-9ab6-bb59b899af41)
+
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147732178/a4fdd72d-8602-4acc-864f-2a399c1f9446)
 
 
