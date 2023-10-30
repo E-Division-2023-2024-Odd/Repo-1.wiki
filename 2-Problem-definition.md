@@ -4,7 +4,7 @@ There is a need for a bot for Pujari of a temple which can help him perform Puja
 | Sl. no.| Question | Answer | Objective/ constraint / function |
 |--------|----------|--------|----------------------------------|
 |1       | Can the bot perform aarti? | yes | Function | 
-|2       | Whether it can dispense dhoop smoke ? | yes  | Objective |
+|2       | whether it can dispense dhoop smoke ? | yes  | Objective |
 |3       | what is the budget? | less than five thousand | Constraint |
 |4       | What is the time given for delivery? | 3 months | Constraint |
 |5       | What is the material used in making of the bot? | It is made of foam sheets | Constraint|
@@ -19,3 +19,5 @@ There is a need for a bot for Pujari of a temple which can help him perform Puja
 |14| Should the bot be automatic or  manual? | it should be semiautomatic | Objective |
 |15| Should the bot be user friendly ? | Yes | Objective| 
 |16| Whether the bot consist of a robotic arm for performing aarti? | Yes | Objective |
+ ## 1.2 Basic survey and requirements 
+|
