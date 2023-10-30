@@ -27,7 +27,7 @@ There is a need for a bot for Pujari of a temple which can help him perform Puja
 |3.| Number of functions performed by bot| 5|
 |4.| Materials to be used | Materials used to build, must be non-toxic and lightweight|
 |5.| time taken by bot to perform pooja | max. 3 minutes| 
-### 1.3 Identifying client's objectives
+###1.3 Identifying client's objectives
 step 1 : Prepare a list of design objectives 
 |Sl no. | Objectives | 
 |-------|------------|
@@ -37,3 +37,10 @@ step 1 : Prepare a list of design objectives
 |04| Machine should perform pooja |
 |05| Machine should perform bhajan|
 
+####Problem definition version 1.1 
+Design a semiautomatic poojari bot that can perform aarti and bhajan. it should also be user-friendly.   
+ 
+#####1.4 Identify constraints  
+|SL. NO. | Constraints| 
+|--------|------------|
+|01.| Machine should be light weighted.                                                                                                                                                                                                                                                            
