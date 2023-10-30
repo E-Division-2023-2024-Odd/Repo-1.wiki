@@ -15,4 +15,7 @@ There is a need for a bot for Pujari of a temple which can help him perform Puja
 |10| Does it have bluetooth connection with phone ?| yes | Objective| 
 |11| whether the bot can provide prasad? | yes| Objective|
 |12| Whether the bot can launch flowers ?| yes | Objective| 
-|13|
+|13| Can the bot sing aarti song and chant mantras | yes | Function |
+|14| Should the bot be automatic or  manual? | it should be semiautomatic | Objective |
+|15| Should the bot be user friendly ? | Yes | Objective| 
+|16| Whether the bot consist of a robotic arm for performing aarti? | Yes | Objective |
