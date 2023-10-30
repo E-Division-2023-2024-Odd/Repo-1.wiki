@@ -21,3 +21,15 @@
  |Special skills | listening to music , thread designing, sportiveness in team |
  |Github |    .. |
  |LinkedIn| ..|
+
+# Student 3
+ | Image |
+ 
+ | Name | Shreya S Jadhav |
+ | ------| -------------------|
+ |Address | H no.9, Malaprabha nagar, Near new busstand, Dharwad 580008 |
+ | Email | 01fe23bbt044@kletech.ac.in |
+ | Interest | Art, throw ball, singing, etc. |
+ | Special skills | listening to songs, thread designing |
+ | Github |   .. |
+ |LinkedIn |  .. |
