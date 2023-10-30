@@ -14,7 +14,8 @@
 |Image| 
 
  |Name | Shreya .B. Malasari |
- |-----| H no.14, Ganachar galli, Mangaiwar peth , Dharwad 580001 |
+ |-----|---------------------|
+ | H no.14, Ganachar galli, Mangaiwar peth , Dharwad 580001 |
  | Email | 01fe23bme112@kletech .ac.in|
  |Interests | Art, volleyball, netball and other sports, etc.|
  |Special skills | listening to music , thread designing, sportiveness in team |
