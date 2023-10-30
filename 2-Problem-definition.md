@@ -20,4 +20,20 @@ There is a need for a bot for Pujari of a temple which can help him perform Puja
 |15| Should the bot be user friendly ? | Yes | Objective| 
 |16| Whether the bot consist of a robotic arm for performing aarti? | Yes | Objective |
  ## 1.2 Basic survey and requirements 
-|
+|Sl no. | observation from surveys | Requirements|
+|-------|--------------------------|-------------|
+|1.| Weight of machine | it should be easy to carry and nonportable |
+|2.| cost | bot should be built within the budget of 5 thousand rupees.| 
+|3.| Number of functions performed by bot| 5|
+|4.| Materials to be used | Materials used to build, must be non-toxic and lightweight|
+|5.| time taken by bot to perform pooja | max. 3 minutes| 
+### 1.3 Identifying client's objectives
+step 1 : Prepare a list of design objectives 
+|Sl no. | Objectives | 
+|-------|------------|
+|01 | Machine should be semiautomatic |
+|02|  Machine should be non portable |
+|03| Machine should be user friendly | 
+|04| Machine should perform pooja |
+|05| Machine should perform bhajan|
+
