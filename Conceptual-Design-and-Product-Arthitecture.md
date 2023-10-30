@@ -4,7 +4,7 @@
 | 2 | Voice command is available |
 | 3 | It has Bluetooth connection with phone |
 | 4 | The bot can sing aarti songs and chant mantras |
-
+C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Network Shortcuts\Presentation1.pptx
 
 |SL.NO| Sub function | Concept 1 | Concept 2 | concept 3 | concept 4 |
 |----- | -------------| ---------- | --------- | ---------- | ---------- |
