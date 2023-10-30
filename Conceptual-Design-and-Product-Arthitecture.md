@@ -5,8 +5,8 @@
 | 3 | It has Bluetooth connection with phone |
 | 4 | The bot can sing aarti songs and chant mantras |
 
-| Function |
-C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Network Shortcuts\Presentation1.pptx
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147732178/4136a379-2ac3-409f-9ab6-bb59b899af41)
+
 
 
 
