@@ -1,5 +1,5 @@
 # student 1
-|Image|![aish ](https://photos.google.com/photo/AF1QipM7DTnNGtEj-wnr30SSpowk6qX8irkrq_v50GaG)
+|Image| (https://photos.google.com/photo/AF1QipM7DTnNGtEj-wnr30SSpowk6qX8irkrq_v50GaG)
 
  | Name | Aishwarya. S. Hiremath |
 |------|------------------------|
