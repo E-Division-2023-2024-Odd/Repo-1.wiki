@@ -33,3 +33,15 @@
  | Special skills | listening to songs, thread designing |
  | Github |   .. |
  |LinkedIn |  .. |
+
+### student 4
+  | Image |
+ 
+  | Name  | Preetam |
+  | ------| -----------------|
+  |Address | H No 130 kanta colony high court road gulbarga 585103
+  | Email | 01febcv110@kletech.ac.in |
+  | Intrest | badminton , cricket |
+  | Special skills | videography, listening music |
+  | Github |   ..|
+  |LinkedIn |  ..|
