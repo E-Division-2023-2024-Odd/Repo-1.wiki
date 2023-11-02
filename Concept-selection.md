@@ -11,4 +11,13 @@
 |Score (-) |   | -19 | 0 | 0 | -22|
 |Total |   | -4 | 0 | 34 | -8|
 
+<html>
+<body>
+<!--StartFragment-->
 
+Design No. | Objective | Score Allocated | Justification for the Score
+-- | -- | -- |--- .
+2 | User friendly | Datum | Used as reference
+  | Automatic | Datum | Used as reference
+  | Entertainment | Datum | Used as reference
+  | portable | Datum | Used as reference
