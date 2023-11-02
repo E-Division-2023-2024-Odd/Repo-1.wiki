@@ -11,11 +11,8 @@
 |Score (-) |   | -19 | 0 | 0 | -22|
 |Total |   | -4 | 0 | 34 | -8|
 
-<html>
-<body>
-<!--StartFragment-->
 
-Design No. | Objective | Score Allocated | Justification for the Score
+|Design No. | Objective | Score Allocated | Justification for the Score|
 |-----------| --------- | --------------- |--- ------------------------|. 
 | User friendly | Datum | Used as reference|
 | Automatic | Datum | Used as reference|
