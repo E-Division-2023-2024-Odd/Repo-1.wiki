@@ -16,21 +16,21 @@
 |-----------| --------- | --------------- |----------------------------| 
 |1| Safety | minise |........|
 | | Ease of use | minise minise | ..........|
-| | Portability | zero | Used as reference|
+| | Portability | zero | non portable setup |
 | | Use of standard parts | plus | .........e|
-| | Cost | plus | ;;; |
+| | Cost | plus | worth the price |
 |2| safety | Datum | Used as reference |
 | | Ease of use | Datum | Used as reference |
 | | Portability | Datum | Used as reference |
 | | Use of standard parts | Datum | Used as reference |
-| | Cost | plus |
+| | Cost | plus | affordable |
 |3| Safety | Plus |......|
 | | Ease of use | Plus plus | .....|
-| | Portability | zero | .....,|
+| | Portability | zero | non portable setup|
 | | Use of standard parts | Plus | ;;;;;| 
-| | Cost | plus | ,,,,|
+| | Cost | plus | affordable|
 |4| Safety | Plus |,,,,,|
 | | Ease of use | minise |//// |
-| | Portability | minise | .... |
-| | Use of standard parts | minise minise |..... |
-| | Cost | plus | .... |
+| | Portability | minise | non portable setup |
+| | Use of standard parts | minise minise  |  |
+| | Cost | plus | worth the price |
