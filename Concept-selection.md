@@ -1,3 +1,5 @@
+# A PUGH CHART
+
 
 
 |Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4|
@@ -10,6 +12,8 @@
 |Score(+) |   | 15 | 0 | 34 | 14|
 |Score (-) |   | -19 | 0 | 0 | -22|
 |Total |   | -4 | 0 | 34 | -8|
+ 
+A JUSTIFICATIONS
 
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
