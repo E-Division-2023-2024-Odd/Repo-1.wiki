@@ -15,6 +15,6 @@
 |Design No. | Objective | Score Allocated | Justification for the Score|
 |-----------| --------- | --------------- |--- ------------------------|. 
 |1|Safety|minise|........|
-| Ease of use | minise | ..........||
-| Portability | zero | Used as reference|
-| Use of standard parts | plus | .........e|
+| | Ease of use | minise | ..........||
+| | Portability | zero | Used as reference|
+| | Use of standard parts | plus | .........e|
