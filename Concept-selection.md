@@ -14,7 +14,7 @@
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
 |-----------| --------- | --------------- |--- ------------------------|. 
-| User friendly | Datum | Used as reference|
-| Automatic | Datum | Used as reference|
-| Entertainment | Datum | Used as reference|
-| portable | Datum | Used as reference|
+|1|Safety|minise|........|
+| Ease of use | minise | ..........||
+| Portability | zero | Used as reference|
+| Use of standard parts | plus | .........e|
