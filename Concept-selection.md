@@ -15,19 +15,22 @@
 |Design No. | Objective | Score Allocated | Justification for the Score|
 |-----------| --------- | --------------- |----------------------------| 
 |1| Safety | minise |........|
-| | Ease of use | minise | ..........|
+| | Ease of use | minise minise | ..........|
 | | Portability | zero | Used as reference|
 | | Use of standard parts | plus | .........e|
+| | Cost | plus | ;;; |
 |2| safety | Datum | Used as reference |
 | | Ease of use | Datum | Used as reference |
 | | Portability | Datum | Used as reference |
 | | Use of standard parts | Datum | Used as reference |
+| | Cost | plus |
 |3| Safety | Plus |......|
-| | Ease of use | Plus | .....|
+| | Ease of use | Plus plus | .....|
 | | Portability | zero | .....,|
-| | Use of standard parts | Plus | ;;;;;|
+| | Use of standard parts | Plus | ;;;;;| 
+| | Cost | plus | ,,,,|
 |4| Safety | Plus |,,,,,|
 | | Ease of use | minise |//// |
 | | Portability | minise | .... |
-| | Use of standard parts | minise |..... |
-
+| | Use of standard parts | minise minise |..... |
+| | Cost | plus | .... |
