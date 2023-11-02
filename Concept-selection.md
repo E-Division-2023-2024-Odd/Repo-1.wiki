@@ -13,7 +13,7 @@
 
 
 |Design No. | Objective | Score Allocated | Justification for the Score|
-|-----------| --------- | --------------- |--- ------------------------|. 
+|-----------| --------- | --------------- |----------------------------| 
 |1|Safety|minise|........|
 | | Ease of use | minise | ..........|
 | | Portability | zero | Used as reference|
