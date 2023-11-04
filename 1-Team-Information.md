@@ -45,3 +45,15 @@
   | Special skills | videography, listening music |
   | Github |   ..|
   |LinkedIn |  ..|
+
+student 5
+|Image| 
+
+ |Name | Ajay k lamani |
+ |-----|---------------------|
+ | Address | Teggi LT,At post Teggi,Tq:Bilagi,Dist:Bagalkot|
+ | Email | 01fe23bcv109@kletech.ac.in|
+ |Interests | Kabbadi, sports, etc.|
+ |Special skills | listening to music , |
+ |Github |    .. |
+ |LinkedIn| ..|
