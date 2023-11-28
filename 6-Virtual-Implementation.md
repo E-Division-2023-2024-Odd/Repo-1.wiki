@@ -58,6 +58,19 @@ Uploading Screenshot 2023-11-27 132432.png…]()
 
 ##6.4: FLOW CHARTS
 #6.5: BILL OF MATERIALS 
+|sl.no.|Part name|Specification|Quantity|Fabrication|
+|------|---------|-------------|--------|-----------|
+|1|Foam board|60cm*30cm*12mm|1|-|
+|2| Acrylic sheet|30cm*20cm*6mm|2|Laser cutting|
+|3|Screw (for foam board)|h=30mm, d=5mm|12|-|
+|4|Attachment screw|h=15mm, d=4mm|15|-|
+|5|dc motor|-|2|-|
+|6|u clamp|0.5 in|2|-|
+|7|L clamp|0.5in|2|-|
+|8|I r Sensor|-|1|-|
+|9|single stranded wire|as required|-|
+|10|soldering led|as required|-|
+|11|jumper wires|as required|-|  
 ###6.6: FINALS
 
 
