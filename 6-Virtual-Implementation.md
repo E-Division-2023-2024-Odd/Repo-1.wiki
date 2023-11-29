@@ -1,5 +1,5 @@
 # 6.1: 2-D SKETCHES OF ALL PARTS
-6.1 A. :BELL 
+## 6.1 A. :BELL 
 (1) LINKS FOR BELL
 ![20231127_063551_101](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/43cae005-118e-4619-8be6-e0941375191b)
 
@@ -39,7 +39,7 @@ E.:FINAL POOJARI BOT
 ![20231127_063508_868](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/cc5badc8-2618-44df-a852-c9e347c52d08)
 
 
-##6.2: 3-D MODELLING
+## 6.2: 3-D MODELLING
 ![Screenshot 2023-11-28 171416](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/36097510-dc80-45a9-bdda-595f255af0af)![Screenshot 2023-11-28 171346](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/75a242cb-a70a-4fc6-a81a-08059998a478)
 
 ![Screenshot 2023-11-27 132331](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/dc769aef-e314-441c-a7c8-bd7dccc22172)
@@ -53,19 +53,20 @@ Uploading Screenshot 2023-11-27 132432.png…]()
 ![Screenshot 2023-11-27 132456](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/3d479f5a-ad8d-499e-97a5-1b0a6adae02c)
 
 ![Screenshot 2023-11-29 054857](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/a75f28fd-2803-44a0-8a97-a0bcf83d1ac0)
-![Screenshot 2023-11-29 054910](https://github.com/E-Division-2023-2024-Odd/Repo-1/asset
+
+![Screenshot 2023-11-29 054910](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/446d1f40-916a-4b10-ab5a-aadde029adf7)
+
 ![Screenshot 2023-11-29 054926](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/8c2d838a-64f5-4fd8-85ca-2bdc0ca958d2)
-s/147710738/446d1f40-916a-4b10-ab5a-aadde029adf7)
 
 
 2 A.:PPOJARI BOT 
-#6.3: CIRCUIT DIAGRAM
+# 6.3: CIRCUIT DIAGRAM
 
 ![WhatsApp Image 2023-11-26 at 21 17 18_c931113c](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/36300fd3-f2b4-4271-807f-1e338aba8cfc)
 
 
-##6.4: FLOW CHARTS
-#6.5: BILL OF MATERIALS 
+## 6.4: FLOW CHARTS
+## 6.5: BILL OF MATERIALS 
 |sl.no.|Part name|Specification|Quantity|Fabrication|
 |------|---------|-------------|--------|-----------|
 |1|Foam board|60cm*30cm*12mm|1|-|
@@ -79,7 +80,7 @@ s/147710738/446d1f40-916a-4b10-ab5a-aadde029adf7)
 |9|single stranded wire|as required|-|
 |10|soldering led|as required|-|
 |11|jumper wires|as required|-|  
-###6.6: FINALS
+## 6.6: FINALS
 
 
 
