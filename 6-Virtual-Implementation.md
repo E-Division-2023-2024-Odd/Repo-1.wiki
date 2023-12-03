@@ -69,6 +69,10 @@ Uploading Screenshot 2023-11-27 132432.png…]()
 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147730260/ba3358cb-628b-478f-b597-d6e2ddf91ab2)
 
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147730260/3c03c94e-1483-4ca0-ba8b-424be7a6c247)
+
+
+
 
 ## 6.5: BILL OF MATERIALS 
 |sl.no.|Part name|Specification|Quantity|Fabrication|
