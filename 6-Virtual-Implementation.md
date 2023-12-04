@@ -58,6 +58,9 @@ Uploading Screenshot 2023-11-27 132432.png…]()
 
 ![Screenshot 2023-11-29 054926](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/8c2d838a-64f5-4fd8-85ca-2bdc0ca958d2)
 
+![Screenshot 2023-12-04 133719](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/a9f14d83-8b21-4837-a802-b4184bf0505a)
+![Screenshot 2023-12-04 133616](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/a6682a56-9138-4800-abae-2a980463340b)
+![Screenshot 2023-12-04 133700](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/a9f3d93c-5b8f-4bd3-b251-d4ae7167785f)
 
 2 A.:PPOJARI BOT 
 # 6.3: CIRCUIT DIAGRAM
