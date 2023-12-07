@@ -51,13 +51,6 @@ Uploading Screenshot 2023-11-27 132432.png…]()
 ![Screenshot 2023-11-27 132520](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/27926529-dde9-4bc3-b8c9-02a6436ac697)
 ![Screenshot 2023-11-27 132535](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/f8c4f10a-6cba-4f88-ada2-5998f957bbc1)
 ![Screenshot 2023-11-27 132456](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/3d479f5a-ad8d-499e-97a5-1b0a6adae02c)
-
-![Screenshot 2023-11-29 054857](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/a75f28fd-2803-44a0-8a97-a0bcf83d1ac0)
-
-![Screenshot 2023-11-29 054910](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/446d1f40-916a-4b10-ab5a-aadde029adf7)
-
-![Screenshot 2023-11-29 054926](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/8c2d838a-64f5-4fd8-85ca-2bdc0ca958d2)
-
 ![Screenshot 2023-12-04 133719](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/a9f14d83-8b21-4837-a802-b4184bf0505a)
 ![Screenshot 2023-12-04 133616](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/a6682a56-9138-4800-abae-2a980463340b)
 ![Screenshot 2023-12-04 133700](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/a9f3d93c-5b8f-4bd3-b251-d4ae7167785f)
