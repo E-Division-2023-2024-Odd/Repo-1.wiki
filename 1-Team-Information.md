@@ -1,5 +1,7 @@
 # student 1
-|Image| (https://photos.google.com/photo/AF1QipM7DTnNGtEj-wnr30SSpowk6qX8irkrq_v50GaG)
+|Image|
+![WhatsApp Image 2024-01-18 at 10 49 35_24045075](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/d1e1aaa1-7ea9-4a68-b2e7-a526dddb0545)
+ 
 
  | Name | Aishwarya. S. Hiremath |
 |------|------------------------|
