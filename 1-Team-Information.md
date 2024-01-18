@@ -59,3 +59,13 @@ student 5
  |Special skills | listening to music , |
  |Github |    .. |
  |LinkedIn| ..|
+
+student 4
+|Name|Sparsha satish jinaga|
+|------|---------------------
+|Address| RMD motors Hero motto corp Belgaum Road Ramdurg-591123|
+|Email| 01fe23bbt052@kletech.ac.in|
+|Interest| art ,singing ,kho-kho|
+|Special skills|listening music ,designing|
+|Github|  ..|
+|LinkIn|  ..|
