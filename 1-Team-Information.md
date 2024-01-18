@@ -61,6 +61,8 @@ student 5
  |LinkedIn| ..|
 
 student 4
+|Image|
+
 |Name|Sparsha satish jinaga|
 |------|---------------------
 |Address| RMD motors Hero motto corp Belgaum Road Ramdurg-591123|
