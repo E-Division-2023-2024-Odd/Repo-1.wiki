@@ -40,6 +40,8 @@ E.:FINAL POOJARI BOT
 
 
 ## 6.2: 3-D MODELLING
+![Screenshot 2024-01-18 172431](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/888dd419-a0c7-4bef-9ff1-a4ede164e6a9)
+
 ![Screenshot 2023-11-28 171416](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/36097510-dc80-45a9-bdda-595f255af0af)![Screenshot 2023-11-28 171346](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/75a242cb-a70a-4fc6-a81a-08059998a478)
 /storage/emulated/0/Android/media/coImages/IMG-20231204-WA0000.jpg
 ![Screenshot 2023-11-27 132331](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/dc769aef-e314-441c-a7c8-bd7dccc22172)
