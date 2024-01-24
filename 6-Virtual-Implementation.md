@@ -59,8 +59,8 @@ Uploading Screenshot 2023-11-27 132432.png…]()
 
 2 A.:PPOJARI BOT 
 # 6.3: CIRCUIT DIAGRAM
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/716ef628-e26c-4354-b8c7-7b9e6b7bc78a)
 
-![WhatsApp Image 2023-11-26 at 21 17 18_c931113c](https://github.com/E-Division-2023-2024-Odd/Repo-1/assets/147710738/36300fd3-f2b4-4271-807f-1e338aba8cfc)
 
 
 ## 6.4: FLOW CHARTS
